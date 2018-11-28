@@ -27,3 +27,12 @@ Net::Proto.getprotoent do |ent|
   p ent
 end
 ```
+
+## MS Windows
+
+The version for MS Windows has some additional functionality. For both the `getprotobyname` and `getprotobynumber` methods, you can provide optional handle and message arguments. If present, the method becomes asynchronous, yielding the handle and message to a block. The handle will receive the message upon completion of the request.
+
+```
+# For example
+Net::Proto.getprotobyname('tcp', SOME_WINDOW, SOME_MSG){ |num, handle| ... }
+```
