@@ -36,3 +36,7 @@ The version for MS Windows has some additional functionality. For both the `getp
 # For example
 Net::Proto.getprotobyname('tcp', SOME_WINDOW, SOME_MSG){ |num, handle| ... }
 ```
+
+## Alternatives
+
+Some of this information can already be obtained via the `socket` library using baked in constants, e.g. `Socket::IPPROTO_TCP`.
