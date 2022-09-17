@@ -11,7 +11,7 @@ ffi 1.0.0 or later.
 
 ## Synopsis
 
-```
+```ruby
 require 'net/proto'
 
 # Using generic method - this should be preferred.
